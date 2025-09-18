@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Martin Perry - Resume</title>
+    <style>
+      /* Print-specific styles */
+      @page {
+        size: letter;
+        margin: 0.25in;
+      }
+
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .competency-grid {
+          page-break-inside: avoid;
+          break-inside: avoid;
+        }
+      }
+
+      /* General styles */
+      body {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        line-height: 1.2;
+        max-width: 8.5in;
+        margin: 0 auto;
+        padding: 0.25in;
+        color: #333;
+        font-size: 9.5pt;
+        background: white;
+      }
+
+      /* Header styles */
+      header {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        margin-bottom: 8pt;
+      }
+
+      .name-section {
+        display: flex;
+        flex-direction: column;
+        gap: 2pt;
+      }
+
+      h1 {
+        font-size: 18pt;
+        margin: 0;
+        color: #2c3e50;
+      }
+
+      .location {
+        color: #666;
+        font-size: 9pt;
+      }
+
+      .contact-info {
+        color: #666;
+        text-align: right;
+        font-size: 9pt;
+        line-height: 1.3;
+      }
+
+      .contact-info a {
+        color: #2c3e50;
+        text-decoration: none;
+      }
+
+      .contact-info a:hover {
+        text-decoration: underline;
+      }
+
+      /* Section headers */
+      h2 {
+        color: #2c3e50;
+        font-size: 11pt;
+        border-bottom: 1px solid #3498db;
+        padding-bottom: 1pt;
+        margin: 8pt 0 6pt 0;
+      }
+
+      /* Content styles */
+      p {
+        margin: 0 0 5pt 0;
+      }
+
+      ul {
+        margin: 4pt 0;
+        padding-left: 14pt;
+      }
+
+      li {
+        margin-bottom: 1pt;
+      }
+
+      .competency-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8pt;
+        margin-bottom: 8pt;
+      }
+
+      .competency-item {
+        padding: 5pt;
+        background: #f8f9fa;
+        border-radius: 4px;
+        border: 1px solid #e9ecef;
+      }
+
+      /* Experience sections */
+      .experience-section {
+        margin-bottom: 10pt;
+      }
+
+      .tech-header {
+        font-weight: bold;
+        color: #2c3e50;
+        margin-bottom: 3pt;
+      }
+
+      .project-title {
+        font-weight: bold;
+        color: #2c3e50;
+      }
+
+      .tech-stack {
+        color: #666;
+        font-style: italic;
+        font-size: 9pt;
+        margin-top: 1pt;
+      }
+
+      /* Work history section */
+      .work-history li {
+        margin-bottom: 2pt;
+      }
+
+      .job-title {
+        color: #2c3e50;
+        font-weight: bold;
+      }
+
+      .job-period {
+        color: #666;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="name-section">
+        <h1>Martin Perry</h1>
+        <div class="location">Atlanta, GA</div>
+      </div>
+      <div class="contact-info">
+        <a href="mailto:martinperry@gatech.edu">martinperry@gatech.edu</a><br />
+        <a href="https://github.com/bobthearsonist" target="_blank"
+          >github.com/bobthearsonist</a
+        ><br />
+        <a href="https://www.linkedin.com/in/martineperry" target="_blank"
+          >linkedin.com/in/martineperry</a
+        >
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Self-starting, highly engaged software engineer specializing in web
+        development and DevOps with exposure to front end systems, and a passion
+        for solving complex technical challenges. Experienced in leading teams
+        and technical objectives, mentoring engineers, bridging multiple areas
+        of expertise, and evangelizing new approaches and technologies within
+        organizations.
+      </p>
+    </section>
+
+    <section>
+      <h2>Software Engineering Experience</h2>
+
+      <div class="competency-grid">
+        <div class="competency-item">
+          <div class="tech-header">Architecture & Design</div>
+          Microservices, Event-Driven, Cloud Native, REST/GraphQL APIs
+        </div>
+        <div class="competency-item">
+          <div class="tech-header">Cloud & Infrastructure</div>
+          AWS, Terraform, Kubernetes, Docker, Kafka
+        </div>
+        <div class="competency-item">
+          <div class="tech-header">Backend Development</div>
+          C#/.NET, Java Spring, Node.js, GoLang, GraphQL, REST APIs
+        </div>
+        <div class="competency-item">
+          <div class="tech-header">Frontend Development</div>
+          React, Angular, Vue.js, TypeScript
+        </div>
+        <div class="competency-item">
+          <div class="tech-header">Testing & Quality</div>
+          TDD, CI/CD, TeamCity, GHA, NUnit, JUnit, Cucumber, Taiko
+        </div>
+        <div class="competency-item">
+          <div class="tech-header">Leadership & Process</div>
+          Technical Leadership, Mentoring, Agile/Scrum
+        </div>
+      </div>
+
+      <div class="experience-section">
+        <div class="tech-header">Web Development & Infrastructure</div>
+        <ul>
+          <li>
+            <span class="project-title">Enterprise Payroll Platform:</span>
+            Built and managed systems processing $762B annually for 70M users,
+            using microservices architecture and event-driven design
+          </li>
+          <li>
+            <span class="project-title">Ad Campaign Management Platform:</span>
+            Developed REST and GraphQL APIs and event pipelines serving 200M
+            monthly active users across major banking platforms
+          </li>
+          <li>
+            <span class="project-title">Cloud Infrastructure:</span> Led AWS
+            migration using Terraform and Kubernetes, implemented CI/CD with
+            GitHub Actions, and established testing frameworks
+          </li>
+          <li>
+            <span class="project-title">SaaS Integration Platform:</span> Built
+            backend services enabling custom NodeJS integrations with robust
+            authentication and credential management
+          </li>
+          <li>
+            <span class="project-title">Healthcare Payment Processing:</span>
+            Developed HIPAA-compliant microservice architecture for billing
+            integrations
+          </li>
+        </ul>
+      </div>
+
+      <div class="experience-section">
+        <div class="tech-header">Leadership & Mentoring</div>
+        <ul>
+          <li>
+            <span class="project-title">Team Leadership:</span> Led multiple
+            engineering teams as Tech Lead and Scrum Master
+          </li>
+          <li>
+            <span class="project-title">Process Improvement:</span> Drove
+            adoption of modern development practices and tooling
+          </li>
+          <li>
+            <span class="project-title">Technical Mentoring:</span> Guided teams
+            in AI toolchain integration, code quality practices, testing
+            automation, and observability implementation
+          </li>
+        </ul>
+      </div>
+
+      <div class="experience-section">
+        <div class="tech-header">Embedded Systems</div>
+        <ul>
+          <li>
+            <span class="project-title">Cockpit Display System:</span> Developed
+            DO178B Level B certified control unit for aircraft displays
+          </li>
+          <li>
+            <span class="project-title">Simulation Platform:</span> Built
+            real-time simulator for cargo bay communications systems
+          </li>
+          <li>
+            <span class="project-title">Military Standards:</span> Created open
+            computer system chassis management standard
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work History</h2>
+      <ul class="work-history">
+        <li>
+          <span class="job-title">Ultimate Kronos Group (UKG)</span> - Lead
+          Software Engineer, Scrum Master
+          <span class="job-period">(2023-2025)</span>
+        </li>
+        <li>
+          <span class="job-title">Razar Technologies</span> - Principal Software
+          Engineer <span class="job-period">(2022-Present)</span>
+        </li>
+        <li>
+          <span class="job-title">Cardlytics</span> - Senior Software Engineer,
+          Tech Lead, Scrum Master <span class="job-period">(2020-2022)</span>
+        </li>
+        <li>
+          <span class="job-title">BetterCloud</span> - Senior Software Engineer
+          <span class="job-period">(2019-2020)</span>
+        </li>
+        <li>
+          <span class="job-title">Patientco (Waystar)</span> - Software Engineer
+          <span class="job-period">(2018-2019)</span>
+        </li>
+        <li>
+          <span class="job-title">CareerBuilder (Monster)</span> - Software
+          Engineer III, Team Lead <span class="job-period">(2015-2018)</span>
+        </li>
+        <li>
+          <span class="job-title"
+            >Forge Health - GT/Emory Medical Startup Incubator</span
+          >
+          - Engineering Advisor <span class="job-period">(2014-2016)</span>
+        </li>
+        <li>
+          <span class="job-title">Georgia Tech Research Institute</span> -
+          Software Engineer <span class="job-period">(2014-2015)</span>
+        </li>
+        <li>
+          <span class="job-title">L-3 Display Systems</span> - Software Engineer
+          <span class="job-period">(2010-2014)</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education-item">
+        <strong>Kennesaw State University</strong> - MS Software Engineering (In
+        Progress)<br />
+        <strong>Georgia Institute of Technology</strong> - BS Electrical
+        Engineering (2010)
+      </div>
+    </section>
+  </body>
+</html>

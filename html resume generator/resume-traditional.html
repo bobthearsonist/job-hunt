@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Martin Perry - Resume</title>
+    <style>
+      /* Paper size enforcement */
+      @page {
+        size: letter;
+        margin: 0.5in;
+      }
+
+      html,
+      body {
+        width: 8.5in;
+        height: 11in;
+        margin: 0;
+        padding: 0;
+      }
+
+      .page {
+        width: 7.5in; /* 8.5in - 2 * 0.5in margin */
+        height: 10in; /* 11in - 2 * 0.5in margin */
+        padding: 0.5in;
+        margin: 0 auto;
+        background: white;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      /* Original styles continue here */
+      body {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        line-height: 1.3;
+        color: #333;
+        font-size: 10pt;
+      }
+
+      /* Header styles */
+      header {
+        text-align: center;
+        margin-bottom: 12pt;
+      }
+
+      h1 {
+        font-size: 18pt;
+        margin: 0 0 4pt 0;
+        color: #2c3e50;
+      }
+
+      .contact-info {
+        color: #666;
+        margin-bottom: 8pt;
+        font-size: 9pt;
+      }
+
+      /* Section headers */
+      h2 {
+        color: #2c3e50;
+        font-size: 11pt;
+        border-bottom: 1px solid #3498db;
+        padding-bottom: 2pt;
+        margin: 8pt 0 6pt 0;
+      }
+
+      /* Content styles */
+      p {
+        margin: 0 0 6pt 0;
+      }
+
+      ul {
+        margin: 4pt 0;
+        padding-left: 15pt;
+      }
+
+      li {
+        margin-bottom: 2pt;
+      }
+
+      /* Current Roles section */
+      .roles-list {
+        line-height: 1.4;
+        margin: 8pt 0;
+        font-size: 9pt;
+      }
+
+      .roles-list p {
+        margin: 0 0 2pt 0;
+      }
+
+      /* Experience sections */
+      .experience-section {
+        margin-bottom: 12pt;
+      }
+
+      .tech-header {
+        font-weight: bold;
+        color: #2c3e50;
+        margin-bottom: 4pt;
+      }
+
+      .project-title {
+        font-weight: bold;
+        color: #2c3e50;
+      }
+
+      .tech-stack {
+        color: #666;
+        font-style: italic;
+        font-size: 9pt;
+        margin-top: 2pt;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Martin Perry</h1>
+        <div class="contact-info">
+          Atlanta, GA | martinperry@gatech.edu | github.com/bobthearsonist
+        </div>
+      </header>
+
+      <section>
+        <h2>Professional Summary</h2>
+        <p>
+          Self-starting, highly engaged full stack engineer specializing in
+          backend development and DevOps with a passion for solving complex
+          technical challenges. Experienced in leading teams, mentoring
+          engineers, and bridging multiple areas of expertise.
+        </p>
+      </section>
+
+      <section>
+        <h2>Employment History</h2>
+        <div class="roles-list">
+          <p>
+            Ultimate Kronos Group (UKG) - Lead Software Engineer - 2023-2025
+          </p>
+          <p>Razar Technologies - Principal Software Engineer - 2022-Present</p>
+          <p>
+            Cardlytics (CDLX) - Senior Software Engineer / Tech Lead - 2020-2022
+          </p>
+          <p>
+            BetterCloud - Senior Software Engineer / Scrum Master - 2019-2020
+          </p>
+          <p>Patientco (now part of Waystar) - Software Engineer - 2018-2019</p>
+          <p>
+            CareerBuilder (now part of Monster) - Software Engineer III / Team
+            Lead - 2015-2018
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Web Development Experience</h2>
+
+        <div class="experience-section">
+          <div class="tech-header">Backend Development</div>
+          <ul>
+            <li>
+              <span class="project-title">Campaign Analytics Platform:</span>
+              Designed and implemented GraphQL APIs and Kafka event pipelines
+              for advertising metrics system processing millions of daily
+              transactions
+            </li>
+            <li>
+              <span class="project-title">SaaS Integration Platform:</span>
+              Built backend services enabling customers to create custom NodeJS
+              integrations with extensive authentication and credential
+              management
+            </li>
+            <li>
+              <span class="project-title">Healthcare Payment Processing:</span>
+              Developed microservice architecture for HIPAA-compliant billing
+              integrations
+            </li>
+            <li class="tech-stack">
+              Primary Technologies: C#/.NET Core, Java Spring Boot, Node.js,
+              GraphQL, Ruby/Rails
+            </li>
+          </ul>
+        </div>
+
+        <div class="experience-section">
+          <div class="tech-header">DevOps & Cloud Infrastructure</div>
+          <ul>
+            <li>
+              <span class="project-title">Cloud Migration:</span> Led complete
+              AWS infrastructure migration using Terraform, including RDS
+              databases and Kafka clusters
+            </li>
+            <li>
+              <span class="project-title">CI/CD Modernization:</span>
+              Implemented GitHub Actions pipelines and automated testing
+              frameworks across multiple teams
+            </li>
+            <li>
+              <span class="project-title">Container Orchestration:</span>
+              Managed Kubernetes deployments across various cloud providers
+              (AWS, GCP)
+            </li>
+            <li class="tech-stack">
+              Primary Technologies: AWS, Terraform, Kubernetes, Docker, GitHub
+              Actions, TeamCity
+            </li>
+          </ul>
+        </div>
+
+        <div class="experience-section">
+          <div class="tech-header">Frontend & Full Stack</div>
+          <ul>
+            <li>
+              <span class="project-title"
+                >Legacy Application Modernization:</span
+              >
+              Converting Rails application to NestJS/Vue.js architecture
+            </li>
+            <li>
+              <span class="project-title">UI Development:</span> Experience with
+              React, Angular, and Vue.js frameworks
+            </li>
+            <li class="tech-stack">
+              Primary Technologies: TypeScript, React, Vue.js, Angular
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="education-item">
+          <strong>Kennesaw State University</strong> - MS Software Engineering
+          (In Progress)<br />
+          <strong>Georgia Institute of Technology</strong> - BS Electrical
+          Engineering (2010)
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
